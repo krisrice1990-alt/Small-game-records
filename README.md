@@ -1,5 +1,7 @@
 # Small Game Records NL
 
+[![Support](https://img.shields.io/badge/support-PayPal-00457C?logo=paypal&logoColor=white)](https://paypal.me/ricearoni420)
+
 A standalone Android/web app for keeping a personal small-game hunting record in Newfoundland and Labrador. This project is separate from HuntMate.
 
 ## Features
